@@ -6,3 +6,6 @@
 * Technical training
 
 Check our [website](https://www.nikwist.be) for more information or to get in touch!
+
+
+https://github.com/user-attachments/assets/1259a5f8-1b07-4165-b6aa-1c4ea7578672
